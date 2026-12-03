@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./**/node_modules/**/*)",
+      "Read(./**/dist/**/*)",
+      "Read(./**/build/**/*)",
+      "Read(./**/out/**/*)",
+      "Read(./**/.next/**/*)",
+      "Read(./**/.git/**/*)",
+      "Read(./**/coverage/**/*)",
+      "Read(package-lock.json)",
+      "Read(yarn.lock)",
+      "Read(pnpm-lock.yaml)",
+      "Read(bun.lock)",
+      "Read(bun.lockb)",
+      "Read(npm-shrinkwrap.json)",
+      "Read(*.log)",
+      "Read(npm-debug.log*)",
+      "Read(yarn-debug.log*)",
+      "Read(yarn-error.log*)",
+      "Read(.pnpm-debug.log*)",
+      "Read(next-env.d.ts)",
+      "Read(*.tsbuildinfo)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(!.env.example)",
+      "Read(!.env.local.example)",
+      "Read(!.env*.example)"
+    ]
+  }
+}
